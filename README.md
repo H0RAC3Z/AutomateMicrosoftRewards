@@ -7,7 +7,7 @@
 The dedicated profile is separate from your normal Edge profile. On the first run, sign in to the Microsoft account used for Rewards in the automated Edge window, and that session is stored in the dedicated profile for later runs.
 
 ## Quick Start
-WILL ONLY RUN IF ALL MICROSOFT EDGE PROGRAMS CLOSED, BACKGROUND TASKS COUNT.   
+Normal Edge windows and tabs can remain open because the script uses a separate Edge profile. If the automated profile is already in use, close the previous automated run before trying again.   
 USE AT YOUR OWN RISK, BOT SEARCHES ARE AGAINST TOS.
 
 ### Requirements
@@ -47,8 +47,6 @@ python main.py
 ```
 
 On Linux, the dedicated profile is stored under `$XDG_CONFIG_HOME` or `~/.config`. On Windows, it is stored under `%LOCALAPPDATA%` (normally `C:\Users\<you>\AppData\Local`). The directory is created automatically.
-
-If Edge reports that the profile is locked, close any previous automated run and try again. 
 
 ## Linux and Windows compatibility
 
