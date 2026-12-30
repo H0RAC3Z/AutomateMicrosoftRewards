@@ -7,6 +7,8 @@
 The dedicated profile is separate from your normal Edge profile. On the first run, sign in to the Microsoft account used for Rewards in the automated Edge window, and that session is stored in the dedicated profile for later runs.
 
 ## Quick Start
+WILL ONLY RUN IF ALL MICROSOFT EDGE PROGRAMS CLOSED, BACKGROUND TASKS COUNT.   
+USE AT YOUR OWN RISK, BOT SEARCHES ARE AGAINST TOS.
 
 ### Requirements
 - Python 3.9 or newer, with `pip` available. The project does not currently pin a Python or Selenium version.
